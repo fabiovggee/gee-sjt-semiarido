@@ -27,13 +27,13 @@
 // var bacia = ee.FeatureCollection('projects/SEU-PROJETO/assets/SUA_BACIA').geometry();
 var bacia = ee.Geometry.Rectangle([-36.9439, -8.2570, -36.5730, -7.9224]);
 
-// Coordenada da estação: [longitude, latitude]. OBRIGATÓRIO para resultados
-// válidos. Com null, o script usa o centro da área apenas como demonstração.
-var COORD_ESTACAO = null;      // ex.: [-36.85, -8.08]
+// Coordenada da estação: [longitude, latitude]. Padrão: estação de São João do
+// Tigre (AESA-PB, código 836000 no HidroWeb). Troque ao mudar a área.
+var COORD_ESTACAO = [-36.85, -8.07];
 
 var ANO = 2024;
 var MES = 1;
-var CHUVA_ESTACAO_MM = 43.7;   // total do mês medido na estação
+var CHUVA_ESTACAO_MM = 43.7;   // total do mês medido na estação (jan/2024)
 
 var ESCALA_AMOSTRA_M = 4000;   // o pixel nativo do TerraClimate tem ~4.638 m
 
@@ -41,10 +41,7 @@ var EXPORTAR = false;          // true: cria as tarefas de exportação
 
 // ---------------------------------------------------------------- PROCESSAMENTO
 
-var estacao = COORD_ESTACAO ? ee.Geometry.Point(COORD_ESTACAO) : bacia.centroid(1);
-if (!COORD_ESTACAO) {
-  print('AVISO: COORD_ESTACAO não foi preenchida. Resultado apenas demonstrativo.');
-}
+var estacao = ee.Geometry.Point(COORD_ESTACAO);
 
 var inicio = ee.Date.fromYMD(ANO, MES, 1);
 var fim = inicio.advance(1, 'month');  // a data final não é incluída no filtro

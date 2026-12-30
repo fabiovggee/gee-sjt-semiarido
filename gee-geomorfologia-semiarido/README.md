@@ -24,11 +24,13 @@ A área padrão é um retângulo em torno da bacia. Para outra área, use uma ge
 ## Antes de usar os resultados
 
 - **Script 02:** a drenagem padrão é uma base global generalizada, útil só para teste. Use a sua drenagem e valide os limiares para a sua área.
-- **Script 03:** preencha a coordenada da estação. O fator de calibração é a razão entre o valor medido e o do TerraClimate, único para a área e o mês. O padrão espacial continua sendo o do TerraClimate.
+- **Script 03:** ao mudar de área ou de mês, troque a coordenada da estação e o valor medido. O fator de calibração é a razão entre o valor medido e o do TerraClimate, único para a área e o mês. O padrão espacial continua sendo o do TerraClimate.
 
 ## Trabalho relacionado
 
-GOMES, F. V.; CASTELO BRANCO, A. O. T.; RODRIGUES, J. M.; SOUZA, J. O. P. Distribuição espacial da precipitação na bacia do Riacho do Tigre através de dados calibrados do TerraClimate. In: 1º Simpósio Norte-Nordeste de Estudos Geográficos sobre Bacias Hidrográficas, Recife, 2026. Menção honrosa. [Anais](https://www.even3.com.br/anais/i-simposio-norte-nordeste-de-estudos-geograficos-sobre-bacias-hidrograficas-642190/)
+Texto publicado sobre o tema do script 03:
+
+GOMES, F. V.; CASTELO BRANCO, A. O. T.; RODRIGUES, J. M.; SOUZA, J. O. P. Distribuição espacial da precipitação na bacia do Riacho do Tigre através de dados calibrados do TerraClimate. In: 1º Simpósio Norte-Nordeste de Estudos Geográficos sobre Bacias Hidrográficas, Recife, 2026. Menção honrosa. [Ver trabalho](https://www.even3.com.br/anais/i-simposio-norte-nordeste-de-estudos-geograficos-sobre-bacias-hidrograficas-642190/1611204-distribuicao-espacial-da-precipitacao-na-bacia-do-riacho-do-tigre-atraves-de-dados-calibrados-do-terreclimate/)
 
 ## Créditos
 
@@ -37,4 +39,7 @@ O script 01 é adaptado do tutorial [MODIS NDVI Times Series Animation](https://
 ## Autor
 
 **Fábio Vitorino Gomes**, geógrafo, doutorando em Geografia (UFPB)
+
+Scripts desenvolvidos por mim. O script 01 parte do tutorial citado em Créditos.
+
 [LinkedIn](https://www.linkedin.com/in/fábio-vitorino-985984377) · [ORCID](https://orcid.org/0000-0001-7204-9979)
